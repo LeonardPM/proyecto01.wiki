@@ -2,6 +2,7 @@
 ![Captura de pantalla 2024-10-17 195951](https://github.com/user-attachments/assets/56ef05a1-b819-4f05-a8d8-8de463b097ce)
 
 2.    Crear un proyecto con el IDE de programación Netbeans, llamado proyecto01, el proyecto debe ser ubicado en la carpeta creada mediante el proceso de clonación.
+![Captura de pantalla 2024-10-17 200446](https://github.com/user-attachments/assets/58824f13-dbb8-4eab-92ab-88e282f739dc)
 
 3.    En la clase Java (.java) creada mediante el proyecto de Netbeans, agregar el siguiente texto, para que se presente dicha información al ejecutar el programa:
 
@@ -11,24 +12,30 @@ Manejado desde GitHub
 Recuerde usar la sentencia
 
 System.out.println("Ejemplo básico de Java Versionado a través de Git Manejado desde GitHub");
+![Captura de pantalla 2024-10-17 201140](https://github.com/user-attachments/assets/5f644bcc-4699-4713-9747-7714c9b64091)
 
 4.    Regresar al git-bash (verificar que estemos dentro de la carpeta clonada, pwd)
+![Captura de pantalla 2024-10-17 201531](https://github.com/user-attachments/assets/44274f24-dbe0-4156-b4b5-ec0b45a75c4d)
 
 5.    Ejecutar el comando
 
 git status
+![Captura de pantalla 2024-10-17 201637](https://github.com/user-attachments/assets/88707e2a-3447-49a2-94db-8e83541a3dbb)
 
 Analizar la salida en consola
 
 6.    Ejecutar el comando
+![Captura de pantalla 2024-10-17 201751](https://github.com/user-attachments/assets/7b75073d-0d12-4318-a88e-7712b105c207)
 
 git add .
 
 7.    Ejecutar el comando
+![Captura de pantalla 2024-10-17 201900](https://github.com/user-attachments/assets/4f2c14ad-abb7-4832-b930-9f0c016fb369)
 
 git commit -a -m "primer commit"
 
 8.    Ejecutar el comando
+![Captura de pantalla 2024-10-17 201931](https://github.com/user-attachments/assets/44fc2977-f3cb-49de-a55a-d41efdda5778)
 
 git push
 
