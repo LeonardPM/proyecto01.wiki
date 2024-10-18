@@ -42,25 +42,29 @@ git push
 Es posible que deba usar el proceso de autenticación con el token (creado previamente)
 
 9.    Verificar que el repositorio en su cuenta de GitHub esté actualizado; en caso de no estar actualizado, debe revisar los casos previos.
+![image](https://github.com/user-attachments/assets/aab9bbd8-e425-4548-bbb3-12dd2edac1c2)
 
 10.   Modificar la clase de Java creada en el proyecto de Netbeans, con el siguiente texto, para que se muestre cuando se ejecute el programa:
-
+![image](https://github.com/user-attachments/assets/e1a07d99-d762-4143-95d4-594ffab04d5d)
 Ejemplo de Java
 Manejado desde GitHub
 Versionado a través de Git
 Creado por <ubicar su usuario de github>
 
 11.Ejecutar el comando
+![Captura de pantalla 2024-10-17 202715](https://github.com/user-attachments/assets/3bec548c-de21-4ffa-a62d-44e5f6cf3c13)
 
 git add .
 
 En esta circunstacia el comando git add sería opcional; pues, no hay archivos nuevos que gestionar, solo archivos modificados.
 
 12.Ejecutar el comando
+![Captura de pantalla 2024-10-17 202844](https://github.com/user-attachments/assets/b0320f69-3597-49d7-9296-2359ab16defd)
 
 git commit -a -m "segundo commit"
 
 13.  Ejecutar el comando
+![Captura de pantalla 2024-10-17 202913](https://github.com/user-attachments/assets/f4c41c3e-cbef-479e-9944-7484ff8bcd05)
 
 git push
 
