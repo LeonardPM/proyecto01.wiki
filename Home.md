@@ -108,6 +108,7 @@ git commit -a -m "tercer commit, trabajando con Git y GitHubClassroom"
 git push
 
 22.  Verificar que el repositorio en su cuenta de github esté actualizado.
+![Captura de pantalla 2024-10-17 204234](https://github.com/user-attachments/assets/0f99b21c-4722-40f9-ab67-29644ec8b354)
 
 A continuación, se resume/ lista los comandos más usados en Git. Si alguno de ellos, le resulta nuevo, se sugiere ejecutarlo y analizar la salida.
 
